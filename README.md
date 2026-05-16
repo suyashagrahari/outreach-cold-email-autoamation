@@ -1,36 +1,44 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🚀 OutReach AI Pro
 
-## Getting Started
+AI-powered outreach message generator for software engineers. Create personalized cold emails, LinkedIn DMs, WhatsApp messages, and referral requests using GPT-4, Claude, Gemini, or AWS Bedrock.
 
-First, run the development server:
+## ✨ Features
 
+- **4 AI Providers**: OpenAI GPT-4, Anthropic Claude, Google Gemini, AWS Bedrock
+- **Resume Manager**: Save and manage multiple resumes using IndexedDB
+- **File Upload Support**: PDF, DOCX, and TXT file parsing
+- **6 Message Types**: LinkedIn DM, Cold Email, WhatsApp, Follow-up, Referral Ask, Connection Note
+- **Smart Auto-Detection**: Automatically detects recipient type from profile
+- **Influence Analysis**: AI scores your message on personalization, hook strength, and CTA clarity
+- **Dark Theme**: Beautiful dark UI with green accents
+
+## 🚀 Getting Started
+
+1. Install dependencies:
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+2. Run the development server:
+```bash
+npm run dev
+```
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+3. Open [http://localhost:3000](http://localhost:3000)
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 📖 How to Use
 
-## Learn More
+1. **Choose AI Provider** and enter API credentials
+2. **Add Your Information**: Paste their profile, your resume, and optionally the job description
+3. **Use Resume Manager**: Save/load resumes from IndexedDB for easy reuse
+4. **Select Message Type & Tone**
+5. **Generate** your personalized outreach message!
 
-To learn more about Next.js, take a look at the following resources:
+## 🎯 Key Benefits
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- **IndexedDB Storage**: All resumes saved locally in browser
+- **Privacy First**: API keys never stored permanently
+- **File Parsing**: Upload PDF/DOCX/TXT resumes and job descriptions
+- **World-Class Prompts**: Engineered for maximum reply rates
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Made with ❤️ for software engineers
